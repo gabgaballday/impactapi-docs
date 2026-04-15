@@ -1,0 +1,41 @@
+{
+  "name": "impactapi",
+  "version": "0.0.1",
+  "description": "Impact API – a sustainability and carbon tracking SDK for developers (coming soon)",
+  "main": "index.js",
+  "bin": {
+    "impactapi": "bin/impactapi.js"
+  },
+  "scripts": {
+    "postinstall": "node -e \"console.log('🌱 Impact API is coming soon. This package is a placeholder while the sustainability SDK is in development.')\""
+  },
+  "keywords": [
+    "impact",
+    "sustainability",
+    "carbon",
+    "emissions",
+    "tracking",
+    "carbon-tracking",
+    "sustainability-api",
+    "environmental",
+    "footprint",
+    "esg",
+    "climate",
+    "energy",
+    "water",
+    "analytics"
+  ],
+  "author": "Gaby Cox",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabgaballday/impactapi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gabgaballday/impactapi/issues"
+  },
+  "homepage": "https://github.com/gabgaballday/impactapi#readme",
+  "engines": {
+    "node": ">=16"
+  }
+}
